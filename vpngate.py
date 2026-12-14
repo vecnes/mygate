@@ -69,31 +69,20 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-    "www.mastervolt.com:8443",
-    "www.carousell.sg:2096",
-    "www.broadcom.com:8443",
-    "www.bis.gov:2083",
-    "www.akasantech.com:2087",
-    "www.dentoncounty.gov:8443",
-    "www.leics.police.uk:2083",
-    "mfa.gov.ua:443",
-    "spring.io:2087",
+    "www.wuduanyun.com:2087",
+    "vps.cheng2001.top:443",
     "www.sage.com:2087",
     "saas.sin.fan:443",
     "bbs.alipansou.com:443",
     "eii.at:443",
     "cf.877774.xyz:443",
+    "auto.dolby.dpdns.org:2083",
+    "cf.3666888.xyz:2087",
+    "cf.xreak.top:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
     "cf.090227.xyz:8443",
-    "cloudflare.182682.xyz:8443",
     "cf.877774.xyz:8443",
-    "cf.0sm.com:8443",
-    "openai.com:8443",
-    "www.shopify.com:8443",
-    "www.visa.com.sg:8443",
-    "icook.tw:8443",
-    "ip.sb:8443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
